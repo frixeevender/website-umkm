@@ -1,0 +1,47 @@
+[
+  {
+    "id": "kopi-tubruk-signature",
+    "name": "Kopi Tubruk Signature",
+    "category": "Kopi",
+    "price": 45000,
+    "stock": 12,
+    "featured": true,
+    "description": "Kopi tubruk khas Rumah Samudra, tersedia dalam kemasan 250 gram."
+  },
+  {
+    "id": "cold-brew-aren",
+    "name": "Cold Brew Aren",
+    "category": "Minuman",
+    "price": 22000,
+    "stock": 4,
+    "featured": false,
+    "description": "Cold brew aren dalam botol 250 ml."
+  },
+  {
+    "id": "es-kopi-gula-aren",
+    "name": "Es Kopi Gula Aren",
+    "category": "Minuman",
+    "price": 20000,
+    "stock": 18,
+    "featured": false,
+    "description": "Espresso, susu, dan gula aren disajikan dalam gelas 250 ml."
+  },
+  {
+    "id": "paket-tester-lokal",
+    "name": "Paket Tester Lokal",
+    "category": "Bundling",
+    "price": 25000,
+    "stock": 0,
+    "featured": false,
+    "description": "Paket perkenalan kopi lokal berisi tiga sachet."
+  },
+  {
+    "id": "kopi-hitam-house-blend",
+    "name": "Kopi Hitam House Blend",
+    "category": "Kopi",
+    "price": 25000,
+    "stock": 8,
+    "featured": false,
+    "description": "House blend kopi hitam dalam kemasan 250 gram."
+  }
+]

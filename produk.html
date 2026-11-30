@@ -39,7 +39,8 @@
 
             <section aria-labelledby="produk-dinamis-title">
                 <h2 id="produk-dinamis-title">Produk Pilihan</h2>
-                <p id="produk-ringkasan" class="produk-status" aria-live="polite">Produk belum dimuat.</p>
+                <p id="catalog-status" class="produk-status loading" aria-live="polite" role="status">Memuat data produk...</p>
+                <p id="produk-ringkasan" class="produk-ringkasan" aria-live="polite">Menunggu data produk.</p>
                 <p id="produk-unggulan">Produk unggulan akan ditentukan melalui JavaScript.</p>
 
                 <div class="filter-bar" role="group" aria-label="Filter kategori produk">
@@ -101,7 +102,7 @@
             <p>Ingin memesan produk?</p>
             <a class="whatsapp-link" href="index.html#kontak">Hubungi Rumah Samudra Kopi</a>
         </footer>
-        <script src="js/app.js" defer></script>
+        <script type="module" src="js/catalog-api.js"></script>
         <script src="js/script.js"></script>
     </body>
 </html>

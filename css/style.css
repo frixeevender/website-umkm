@@ -258,6 +258,11 @@ section {
     border-radius: var(--radius-pill);
 }
 
+.filter-button:disabled {
+    cursor: wait;
+    opacity: 0.65;
+}
+
 .filter-button:hover,
 .filter-button:focus-visible {
     color: var(--color-text);
@@ -276,6 +281,36 @@ section {
 #produk-unggulan {
     color: var(--color-primary);
     font-weight: 700;
+}
+
+.produk-status {
+    padding: var(--space-2) var(--space-3);
+    border-radius: var(--radius-sm);
+    font-weight: 700;
+}
+
+.produk-status.loading {
+    color: #075985;
+    background: #e0f2fe;
+}
+
+.produk-status.success {
+    color: #166534;
+    background: #dcfce7;
+}
+
+.produk-status.empty {
+    color: #92400e;
+    background: #fef3c7;
+}
+
+.produk-status.error {
+    color: #991b1b;
+    background: #fee2e2;
+}
+
+.produk-ringkasan {
+    color: var(--color-muted);
 }
 
 .js-product-card {
